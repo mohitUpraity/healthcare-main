@@ -1,0 +1,6 @@
+{
+  "name": "Welldone Health",
+  "description": "Doctor Portal and Clinic Queue Management App",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
